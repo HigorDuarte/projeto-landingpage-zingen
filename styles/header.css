@@ -3,4 +3,8 @@ header {
     margin-right: auto;
   }
 
+  & img {
+    display: block;
+  }
+
 }
