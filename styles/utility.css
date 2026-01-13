@@ -49,6 +49,10 @@
   gap: 1.5rem;
 }
 
+.border-radius {
+  border-radius: 10px;
+}
+
 @media (width >= 80em) {
   .container {
     --max-width: 80rem;

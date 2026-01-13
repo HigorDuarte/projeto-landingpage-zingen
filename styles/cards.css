@@ -1,0 +1,27 @@
+.cards {
+  margin-top: 2.5rem;
+
+  .card {    
+    background-color: var(--surface-color);
+    margin-block: 1rem;
+
+    & p {
+      color: var(--text-color-secondary);
+    }
+
+    & h2 {
+      margin-bottom: .5rem;
+      line-height: 2.5rem;
+    }
+  }
+
+  .card {
+    display: flex;
+    position: relative;
+    
+    
+    & div {
+      width: 16rem;
+    }
+  }
+}
