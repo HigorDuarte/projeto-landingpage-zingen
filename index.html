@@ -23,6 +23,7 @@
       </nav>
     </div>
   </header>
+
   <section id="hero">
     <div class="container py-xl">
       <img src="assets/music-bars.svg" alt="barra-de-musica">
@@ -49,22 +50,22 @@
       <div>
       <header>
         <strong>Conheça o app</strong>
-        <h2>O aplicativo perfeito para aprender a cantar</h2>
+        <h3>O aplicativo perfeito para aprender a cantar</h3>
       </header>
       <p>Nosso algortimo de Inteligência Artificial permite remover a voz original e manter as melodias das músicas. Dessa forma, temos o maior repertório </p>
       </div>
-      <div class="desktop-only">
-        <img src="assets/smartphones.png" alt="dois celulares">
+      <div>
+        <img class="desktop-only" src="assets/smartphones.png" alt="dois celulares">
       </div>
     </div>
   </section>
 
   <section id="features">
-    <div class="container cards">
+    <div class="cards container py-xl grid gap-1.5">
       <div class="card py-lg px-lg border-radius">
         <div>
           <img src="assets/icons/MagicWand.svg" alt="">
-          <h2>A maior biblioteca de músicas de Karaokê</h2>
+          <h3>A maior biblioteca de músicas de Karaokê</h3>
           <p>Nossa IA remove a voz de qualquer música e a deixa pronta para cantar, num passe de mágica</p>
         </div>
       </div>
@@ -72,16 +73,16 @@
       <div class="card py-lg px-lg border-radius">
         <div>
           <img src="assets/icons/GameController.svg" alt="">
-          <h2>experiência gamificada</h2>
+          <h3>experiência gamificada</h3>
           <p>Sua performance é pontuada de acordo com nosso algoritmo ultra preciso. Desafie-se, ganhe reconhecimento e comemore sua evolução!</p>
         </div>
-        <img  class="desktop-only" src="assets/Tela 2.png" alt="">
+        <img class="desktop-only" src="assets/Tela 2.png" alt="">
       </div>
       
       <div class="card py-lg px-lg border-radius">
         <div>
           <img src="assets/icons/MicrophoneStage.svg" alt="">
-          <h2>Grave suas performances</h2>
+          <h3>Grave suas performances</h3>
           <p>Seja para compartilhar com os amigos ou para acompanhar sua evolução. nosso recurso de gravação de áudio e video permite que você aproveite e experiêncie ao máximo!</p>
         </div>
       </div>
@@ -89,7 +90,7 @@
       <div class="card py-lg px-lg border-radius grid">
         <div>
           <img src="assets/icons/UsersThree.svg" alt="">
-          <h2>Compartilhe com a comunidade</h2>
+          <h3>Compartilhe com a comunidade</h3>
           <p>Compartilhe suas gravações com a comunidade, interaja e explre a performance vocal de outras pessoas no seu feed!</p>
         </div>
         
@@ -99,11 +100,66 @@
       <div class="card py-lg px-lg border-radius">
         <div>
           <img src="assets/icons/MusicNotes.svg" alt="">
-          <h2>Letras em tempo-real</h2>
+          <h3>Letras em tempo-real</h3>
           <p>Nunca perca o ritmoo com as letras das músicas sincronizadas e exibidas em tempo real. Você também pode ativar a voz original da música para ajudar.</p>
         </div>
         <img class="desktop-only" src="assets/Tela 3.png" alt="">
       </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="container px-xl py-xl">
+      <header>
+        <strong>Planos e preços</strong>
+        <h3>Assine e tenha acesso ilimitado a todas as Funcionalidades</h3>
+      </header>
+      
+      <div class="cards even-columns items-center">
+        <div class="card py-lg px-lg">
+          <h3>Básico</h3>
+          <p>Baixe o app e comece a cantar agora mesmo!</p>
+          <zin-pricing>Grátis</zin-pricing>
+          <a href="#download" aria-label="Baixar agora" class="btn btn-md"></a>
+          <div class="separator"></div>
+          <ul role="list" class="grid gap-1">
+            <li>Com anúncios</li>
+            <li>Até 5 músicas por dia</li>
+            <li>Cante apenas as músicas disponiveis no planos gratúito</li>
+          </ul>
+        </div>
+        
+        <div class="premium">
+          <div class="card py-lg px-lg">
+            <span>1 mês grátis</span>
+          <h3>Premium</h3>
+          <p>Ideal para quem já cansou de passar vergonha no Karaokê</p>
+          <zin-pricing>R$ 24,90 <small>/mês</small></zin-pricing>
+          <a href="#" class="btn btn-md">Experimente de graça</a>
+          <div class="separator"></div>
+          <ul role="list" class="grid gap-1">
+            <li>Sem interrupção de anúncios</li>
+            <li>Cante quantas músicas quiser</li>
+            <li>Cante todas as músicas da biblioteca</li>
+          </ul>
+          </div>
+        </div>
+        
+        <div class="card py-lg px-lg">
+          <h3>Familia</h3>
+          <p>Para aquelas familias que adoram se reunir para cantar</p>
+          <zin-pricing>R$ 21,90 <small>/mês por pessoa</small></zin-pricing>
+          <a href="#download" aria-label="Assinar agora" class="btn btn-md"></a>
+          <div class="separator"></div>
+          <ul role="list" class="grid gap-1">
+            <li>Sem interrupção de anúncios</li>
+            <li>Cante quantas músicas quiser</li>
+            <li>Cante todas as músicas da biblioteca</li>
+          </ul>
+          <p>Minimo de 4 pessoas no plano familia</p>
+        </div>
+      </div>
+      
     </div>
   </section>
 

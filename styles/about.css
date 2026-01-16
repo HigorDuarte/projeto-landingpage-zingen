@@ -1,8 +1,7 @@
 #about {
   background-color: var(--surface-color);
 
-  div {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  & .even-columns {
+    gap: 2rem;
   }
 }
