@@ -1,0 +1,38 @@
+footer {
+  
+  & h3 {
+    margin-bottom: 2rem;
+  }
+
+  & div > strong {
+      display: block;
+      font: var(--fw-md) var(--fs-sm)/100% var(--ff-sans);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-color-primary);
+  }
+
+  & div {
+    margin-bottom: 3rem;
+    
+    & p, & strong {
+      margin-bottom: 1rem;
+    }
+  }
+
+  .social-medias {
+    & div {
+      margin-block: 1rem;
+      display: flex;
+      gap: 1.5rem;
+    }
+  }
+
+  @media (width >= 80em) {
+    .social-medias {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+}
